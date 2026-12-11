@@ -1,13 +1,17 @@
 
-const menuToggle = document.getElementById("menu-toggle");
-const nav = document.getElementById("nav");
+document.addEventListener("DOMContentLoaded", function () {
+    const menuToggle = document.getElementById("menu-toggle");
+    const nav = document.getElementById("nav");
 
-menuToggle.addEventListener("click", function () {
-    nav.classList.toggle("open");
-});
+    if (menuToggle && nav) {
+        menuToggle.addEventListener("click", function () {
+            nav.classList.toggle("open");
+        });
 
-nav.querySelectorAll("a").forEach(function (link) {
-    link.addEventListener("click", function () {
-        nav.classList.remove("open");
-    });
+        nav.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", function () {
+                nav.classList.remove("open");
+            });
+        });
+    }
 });
