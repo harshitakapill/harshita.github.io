@@ -1,21 +1,43 @@
+// MOBILE NAVIGATION
 
-// Smooth scrolling for navigation links
-document.querySelectorAll('a[href^="#"]').forEach(link => {
-    link.addEventListener('click', function(e) {
-        const target = document.querySelector(this.getAttribute('href'));
+const menuToggle = document.getElementById("menu-toggle");
 
-        if (target) {
-            e.preventDefault();
-            target.scrollIntoView({
-                behavior: 'smooth'
-            });
-        }
-    });
+const nav = document.getElementById("nav");
+
+menuToggle.addEventListener("click", () => {
+
+    nav.classList.toggle("open");
+
 });
 
-// Update copyright year automatically
-const year = document.getElementById('year');
 
-if (year) {
-    year.textContent = new Date().getFullYear();
-}
+// CLOSE MENU AFTER CLICKING A LINK
+
+nav.querySelectorAll("a").forEach((link) => {
+
+    link.addEventListener("click", () => {
+
+        nav.classList.remove("open");
+
+    });
+
+});
+
+
+// MARIO COIN COUNTER
+
+const playerLabel = document.querySelector(".character-label");
+
+const coinCount = document.getElementById("coin-count");
+
+let coins = 0;
+
+playerLabel.addEventListener("click", () => {
+
+    coins++;
+
+    coinCount.textContent = String(coins).padStart(3, "0");
+
+    playerLabel.textContent = `PLAYER: HARSHITA +${coins} 🪙`;
+
+});
