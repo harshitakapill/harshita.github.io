@@ -2,24 +2,12 @@
 const menuToggle = document.getElementById("menu-toggle");
 const nav = document.getElementById("nav");
 
-menuToggle.addEventListener("click", () => {
-  nav.classList.toggle("open");
+menuToggle.addEventListener("click", function () {
+    nav.classList.toggle("open");
 });
 
-nav.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", () => {
-    nav.classList.remove("open");
-  });
-});
-
-// Mario coin counter
-const playerLabel = document.querySelector(".character-label");
-const coinCount = document.getElementById("coin-count");
-
-let coins = 0;
-
-playerLabel.addEventListener("click", () => {
-  coins++;
-  coinCount.textContent = String(coins).padStart(3, "0");
-  playerLabel.textContent = `PLAYER: HARSHITA +${coins} 🪙`;
+nav.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+        nav.classList.remove("open");
+    });
 });
