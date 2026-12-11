@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@400;500;700;900&display=swap');
 
 :root {
@@ -215,6 +216,20 @@ footer a:hover {
   border: 2px solid #d4e5ff;
   color: #fff;
   box-shadow: 4px 4px #142440;
+}
+
+/* DOWNLOAD RESUME BUTTON */
+
+.btn-resume {
+  background: #f36c57;
+  color: white;
+  border: 3px solid #ff9b83;
+  box-shadow: 5px 5px #873b32;
+}
+
+.btn-resume:hover {
+  background: #ff826c;
+  transform: translateY(-4px);
 }
 
 .hero-art {
